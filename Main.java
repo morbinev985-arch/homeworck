@@ -119,6 +119,7 @@ public class Main {
             System.out.println("Максимальное число равное " + Three);
         } else if (Three > One && Three > Two) {
             System.out.println("Максимальное число равное " + Three);
+            System.out.println("end");
         }
     }
 }
